@@ -1,9 +1,6 @@
 const mongoose = require('mongoose')
 require('dotenv').config()
 //Define the mongoDB connection url.
-//const mongoURL = "mongodb://127.0.0.1:27017/person"
-//const mongoURL = "mongodb+srv://amitproject:amit1311@project.knlbs0c.mongodb.net/"
-
 const mongoURL = process.env.MONGO_URL
 
 //set up mongoDB connection
